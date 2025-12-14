@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Цветарски магазин | Bloom</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+margin-bottom: 40px;
+font-size: 32px;
+color: #2e7d32;
+}
+
+
+.about p {
+max-width: 800px;
+margin: auto;
+text-align: center;
+font-size: 18px;
+}
+
+
+.products {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 30px;
+}
+
+
+.card {
+background: white;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+transition: transform 0.2s;
+}
+
+
+.card:hover { transform: translateY(-5px); }
+
+
+.card img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+}
+
+
+.card .info {
+padding: 15px;
+text-align: center;
+}
+
+
+.card .info h3 { margin-bottom: 10px; }
+
+
+.price { color: #4CAF50; font-weight: bold; }
+
+
+.contact {
+background: #e8f5e9;
+}
+
+
+.contact form {
+max-width: 600px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+
+.contact input, .contact textarea {
+padding: 12px;
+border-radius: 5px;
+border: 1px solid #ccc;
+font-size: 16px;
+}
+
+
+.contact button {
+background: #4CAF50;
+color: white;
+padding: 12px;
+border: none;
+border-radius: 5px;
+font-size: 18px;
+cursor: pointer;
+}
+
+
+.contact button:hover { background: #388e3c; }
+
+
+footer {
+background: #2e7d32;
+color: white;
+text-align: center;
+padding: 20px 0;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<nav>
+<h1>Bloom</h1>
+<ul>
+<li><a href="#home">Начало</a></li>
+<li><a href="#about">За нас</a></li>
+<li><a href="#products">Букети</a></li>
+<li><a href="#contact">Контакти</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+
+<div class="hero" id="home">
+<h2>Най-красивите цветя за всеки повод</h2>
+</div>
+
+
+<section class="about" id="about">
+<div class="container">
+<h2>За нас</h2>
+<p>
+Ние сме модерен цветарски магазин, който предлага свежи цветя,
+стилни букети и професионално аранжиране за сватби, рождени дни
+и специални събития.
+</p>
+</div>
+</section>
+
+
+<section id="products">
+<div class="container">
+<h2>Нашите букети</h2>
+<div class="products">
+<div class="card">
+<img src="RozovBuket.jpg">
+<div class="info">
+<h3>Розов букет</h3>
+<p class="price">45 лв.</p>
+</div>
+</div>
+
+
+<div class="card">
+<img src="ProletnaAranjirovka.jpg">
+<div class="info">
+<h3>Пролетна аранжировка</h3>
+<p class="price">60 лв.</p>
+</div>
+</div>
+
+
+<div class="card">
+<img src="LuksozenBuket.jpg">
+<div class="info">
+<h3>Луксозен букет</h3>
+<p class="price">90 лв.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="contact" id="contact">
+<div class="container">
+<h2>Свържете се с нас</h2>
+<form>
+<input type="text" placeholder="Вашето име" required>
+<input type="email" placeholder="Имейл" required>
+<textarea rows="5" placeholder="Съобщение"></textarea>
+<button type="submit">Изпрати</button>
+</form>
+</div>
+</section>
+
+
+<footer>
+<p>© 2025 Bloom Flower Shop. Всички права запазени.</p>
+</footer>
+</body>
+</html>
